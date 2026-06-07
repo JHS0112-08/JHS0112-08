@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Jang Hyeon-Seong 👋
 
-<!--
-**JHS0112-08/JHS0112-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Aspiring Cyber Security Specialist | Vocational High School Student
 
-Here are some ideas to get you started:
+I am a passionate high school senior majoring in Information Security, continuously challenging myself in the field of cybersecurity. My ultimate goal is to build a professional career as a security expert in Germany. I specialize in Linux environments, network security, and practical problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Awards & Certifications
+* **Bronze Medal**, Regional Skills Competition (Cyber Security) - 2026
+* **Qualified for National Skills Competition (Cyber Security) - *Upcoming 2026*
+* **Craftsman Information Equipment Operation** (HRDK) - 2026
+* **Linux Master Level 2** (KAIT) - 2025
+
+## 🛠️ Tech Stack & Skills
+* **OS:** Linux (Debian/RedHat), Windows Server
+* **Security:** Penetration Testing, Network Analysis (Wireshark), CTF Challenges
+* **Languages:** Python, Bash, C
+* **Tools:** Nmap, Metasploit, Burp Suite
+
+## 📈 Current Focus
+* Intensively preparing for the upcoming National Skills Competition.
+* Studying German (A1/A2 level) for future career opportunities in Germany.
+* Building automated security scripts and writing CTF write-ups.
+
+📫 **Reach me at:** meltan2234@gmail.com | [LinkedIn 프로필 링크(있다면)]
